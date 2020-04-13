@@ -253,9 +253,9 @@
 
    ![10](https://user-images.githubusercontent.com/62317649/79068697-028e5180-7cf3-11ea-975c-6db21ba6675a.PNG)
 
-3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html. Pada bagian ini seharusnya bagian kodepos menjadi kode_pos sesuai dengan database.
+3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html.
 
-   ![3](https://user-images.githubusercontent.com/62317649/79046123-2725f300-7c39-11ea-85cc-bdf6d4599f04.PNG)
+   ![g](https://user-images.githubusercontent.com/62317649/79094676-788dc980-7d82-11ea-89a2-fdf1f31ec084.PNG)
  
 4. Jika sudah kemudian tambahkan pada app.module.ts
 
