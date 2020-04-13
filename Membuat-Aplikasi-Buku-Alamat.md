@@ -358,6 +358,30 @@
 
    ![29](https://user-images.githubusercontent.com/62317649/79089217-930a7780-7d6f-11ea-988a-39e1498f7544.PNG)
 
+### Menge-push pada repostori
+1. Sebelumnya menggunakan perintah git console alamat repostori masing-masing untuk membuat sebuah folder di dalam folder buku-alamat.
 
-SEKIAN ATAS BEBERAPA HARI IBADAH NGODING, SEMOGA DIBERIKAN KESEHATAN UNTUK KITA SEMUA
+   ![WhatsApp Image 2020-04-13 at 11 45 07 AM](https://user-images.githubusercontent.com/62317649/79093820-a3c2e980-7d7f-11ea-9cf8-917e718d5d5f.jpeg)
+
+2. Kemudian tuliskan perintah git status
+   ![a](https://user-images.githubusercontent.com/62317649/79093885-d79e0f00-7d7f-11ea-9bfc-c4dc57505bdc.PNG)
+
+3. Lalu tulis perintah git add .
+   ![b](https://user-images.githubusercontent.com/62317649/79093990-32d00180-7d80-11ea-82d4-01b483f1459b.PNG)
+
+4. Cek kembali dengan git status
+   ![c](https://user-images.githubusercontent.com/62317649/79094088-8d695d80-7d80-11ea-860d-c7fe9dd390be.PNG)
+
+5. Lalu tuliskan perintah git commit -m "tekweblanjut-1800016083"
+   ![d](https://user-images.githubusercontent.com/62317649/79094199-f05af480-7d80-11ea-8d00-ec27b5eb8008.PNG)
+
+6. Kemudian perintah git push -u origin master
+   ![e](https://user-images.githubusercontent.com/62317649/79094288-3b750780-7d81-11ea-80b4-07fa3e0b803e.PNG)
+
+7. Maka akan menjadi seperti di bawah ini
+   ![f](https://user-images.githubusercontent.com/62317649/79094357-71b28700-7d81-11ea-8da7-1b1f0f3c0be9.PNG)
+
+
+SEKIAN ATAS BEBERAPA HARI IBADAH NGODING, SEMOGA DIBERIKAN KESEHATAN UNTUK KITA SEMUA, AAMIIN
+
 SEKIAN DAN TERIMA KASIH :).
