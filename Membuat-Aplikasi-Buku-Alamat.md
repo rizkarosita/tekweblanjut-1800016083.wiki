@@ -253,7 +253,7 @@
 
    ![10](https://user-images.githubusercontent.com/62317649/79068697-028e5180-7cf3-11ea-975c-6db21ba6675a.PNG)
 
-3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html
+3. Kemudian tambahkan kode sesuai modul pada file tambah-alamat.component.html. Pada bagian ini seharusnya bagian kodepos menjadi kode_pos sesuai dengan database.
 
    ![3](https://user-images.githubusercontent.com/62317649/79046123-2725f300-7c39-11ea-85cc-bdf6d4599f04.PNG)
  
@@ -288,9 +288,9 @@
 
 ### Memperbarui Data
 
-1.  Edit data sesuai modul tambahkan coding seperti di bawah ini 
+1. Edit data sesuai modul tambahkan coding seperti di bawah ini 
     
-    ![13](https://user-images.githubusercontent.com/62317649/79070972-29ed1a80-7d03-11ea-91cf-ad8ae7862f1f.PNG)
+   ![13](https://user-images.githubusercontent.com/62317649/79070972-29ed1a80-7d03-11ea-91cf-ad8ae7862f1f.PNG)
 
 2. Jika sudah sesuaikan code pada app.component.ts
  
@@ -310,7 +310,7 @@
 
 6. Maka Kita Perlu untuk menambahkan seperti di bawah ini
 
-  ![18](https://user-images.githubusercontent.com/62317649/79072049-1e045700-7d09-11ea-9e10-c3bfa94173d3.PNG)
+   ![18](https://user-images.githubusercontent.com/62317649/79072049-1e045700-7d09-11ea-9e10-c3bfa94173d3.PNG)
 
 ### Menghapus Data
 
@@ -344,7 +344,7 @@
 
 3. Tampilan di lihat pada detail
 
-   ![26](https://user-images.githubusercontent.com/62317649/79089096-05c72300-7d6f-11ea-8bdd-09572dc17488.PNG
+   ![26](https://user-images.githubusercontent.com/62317649/79094487-f00f2900-7d81-11ea-84b1-711866deb774.PNG)
 
 4. Kemudian kita edit Kota menjadi Bantul, dan di lihat dari detail
 
